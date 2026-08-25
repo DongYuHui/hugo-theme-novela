@@ -20,11 +20,12 @@ Edit your `config.toml` to add the theme settings:
 
 ```yaml
 baseURL: "https://example.com"
-languageCode: "en-us"
+locale: "en-US"
 title: "Hugo Novela"
 pygmentsstyle: 'monokai'
 theme: "hugo-theme-novela"
-paginate: 10
+pagination:
+  pagerSize: 10
 
 # Theme i18n support
 # Available values: en, zh-cn
