@@ -1,3 +1,4 @@
+{{ if partial "func/ShowAuthors.html" . }}
     <div class="bio-container">
         {{ range site.Taxonomies.authors }}
             {{ with .Page }}
@@ -18,3 +19,4 @@
             {{ end }}
         {{ end }}
     </div>
+{{ end }}

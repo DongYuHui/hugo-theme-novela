@@ -45,6 +45,8 @@ params:
   footerTitle: "DongYuHui"
   footerRecord: "Hello World"
   showAbout: true
+  # Show author bios, article bylines, and author page content.
+  showAuthors: true
 ```
 
 Create your first draft post and preview it locally:

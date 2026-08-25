@@ -24,3 +24,4 @@ params:
   footerTitle: "DongYuHui"
   footerRecord: "Hello World"
   showAbout: true
+  showAuthors: true

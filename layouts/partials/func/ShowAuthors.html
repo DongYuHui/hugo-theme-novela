@@ -1,0 +1,14 @@
+{{/*
+  ShowAuthors
+  Reports whether author information should be rendered.
+
+  The feature is enabled by default for backwards compatibility. Set
+  params.showAuthors to false in the site configuration to disable it.
+
+  @return Boolean
+*/}}
+{{ $showAuthors := true }}
+{{ if isset .Site.Params "showauthors" }}
+  {{ $showAuthors = .Site.Params.showAuthors }}
+{{ end }}
+{{ return $showAuthors }}
