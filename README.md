@@ -107,7 +107,6 @@ Ad the name of the author to the "authors" field:
 ```yaml
 authors:
   - Dong Xiao Hui
-  - Chen Xiao Mei
 ```
 
 ### Newsletter CTA
