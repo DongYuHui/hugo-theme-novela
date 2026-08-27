@@ -20,7 +20,7 @@ Edit your `config.toml` to add the theme settings:
 
 ```yaml
 baseURL: "https://example.com"
-locale: "en-US"
+locale: "zh-CN"
 title: "Hugo Novela"
 pygmentsstyle: 'monokai'
 theme: "hugo-theme-novela"
